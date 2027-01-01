@@ -3,13 +3,13 @@
 
 <img src="YOUR_IMAGE_LINK" width="200">
 
-# YOUR NAME
+# name name 
 
 ୨ৎ ─────── ⋆⋅☆⋅⋆ ─────── ୨ৎ
 
 **ABOUT ME**
 
-Your introduction here!
+intro shi
 
 </div>
 
@@ -21,7 +21,7 @@ Your introduction here!
 
 **INTERESTS**
 
-Your interests here.
+fandoms and shii
 
 </td>
 <td align="center" width="50%">
@@ -30,7 +30,7 @@ Your interests here.
 
 **BOUNDARIES**
 
-Your boundaries here.
+boundarieee
 
 </td>
 </tr>
@@ -44,7 +44,7 @@ Your boundaries here.
 
 ୨ৎ ─────────────── ୨ৎ
 
-**THANK YOU FOR VISITING!**
+**wip!**
 
 </div>
 
