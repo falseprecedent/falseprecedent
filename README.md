@@ -1,75 +1,53 @@
- <div align="center">
 
-<!-- HEADER -->
-<img width="1787" height="314" alt="Untitled107_20261101183132" src="https://github.com/user-attachments/assets/66f39038-61b8-4350-92a6-e25a18c6065b" />
+<div align="center">
 
+<img src="YOUR_IMAGE_LINK" width="200">
 
+# YOUR NAME
 
-<br>
+୨ৎ ─────── ⋆⋅☆⋅⋆ ─────── ୨ৎ
 
-   nɑოe ｡
+**ABOUT ME**
 
-<h2>Renryn 𓂃 Hiromi 𓂃 Kacchan</h2>
+Your introduction here!
 
-★ . ⠀⠀ ᖘʳກ𑂘𓈒
+</div>
 
-he / himㅤㅤ𓏏𓏏ㅤㅤartist & animator
-
-<br>
-
-<!-- INTRO + SPRITE -->
-<table>
+<table align="center">
 <tr>
-<img width="1787" height="986" alt="Untitled107_20261101183101" src="https://github.com/user-attachments/assets/3492f2c2-c853-4956-b41c-391fafba429d" />
+<td align="center" width="50%">
 
+<img src="YOUR_INTERESTS_IMAGE" width="100%">
 
+**INTERESTS**
 
-<td width="65%" align="left" valign="middle">
+Your interests here.
 
-✦ ࣪ ⠀⠀ຣᡶᨡᡶυ𑂘𓈒
+</td>
+<td align="center" width="50%">
 
-awkward at first, talkative with friends.
+<img src="YOUR_BOUNDARIES_IMAGE" width="100%">
 
-drained easily; slow to warm up.
+**BOUNDARIES**
+
+Your boundaries here.
 
 </td>
 </tr>
 </table>
 
-<br>
+<div align="center">
 
-<!-- INTERESTS -->
-★ . ⠀⠀ ᥎᧙ Ꭵո𝓽𑂘𓈒
+## SOCIALS
 
-JJK 𓈒 Dandy's World 𓈒 Witch Hat Atelier
+[GitHub](YOUR_LINK) ・ [Other](YOUR_LINK)
 
-Alien Stage 𓈒 MHA 𓈒 Genshin
+୨ৎ ─────────────── ୨ৎ
 
-Minecraft 𓈒 Roblox
+**THANK YOU FOR VISITING!**
 
-<br>
+</div>
 
-<!-- FICTKINS -->
-✦ ࣪ ⠀⠀ᠻᎥᥴ𝓽𝓴Ꭵո𝓼𓈒
-
-Hiromi Higuruma 𓈒 Neuvillette 𓈒 Nagumo
-
-<br>
-
-<!-- SOCIALS -->
-★ . ⠀⠀ ᥣᎥո𝓴𝓼𓈒
-
-<a href="https://github.com/falseprecedent">GitHub</a>
-ㅤ𓏲ㅤ
-<a href="https://rentry.co/renryn">Rentry</a>
-ㅤ𓏲ㅤ
-<a href="https://renryn.atabook.org/">Atabook</a>
-
-<br>
-
-✦ ࣪ ⠀⠀ thanks for visiting 𓈒
-
-<img width="1787" height="314" alt="Untitled107_20261101183137" src="https://github.com/user-attachments/assets/f70ad8a9-ac75-4fc0-a0e3-4bafe4a05c07" />
 
 
 </div>
