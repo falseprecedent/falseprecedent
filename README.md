@@ -4,13 +4,14 @@
 <img width="1200" height="1025" alt="IMG_1180" src="https://github.com/user-attachments/assets/0b56d211-9f88-48e0-9625-b95fc1ca6707" />
 
 
-# name name 
+# 𝗋𝗲n𝗋ყn / zׁׅ֬𝗲ℓ / ჩı𝗋𝛐ოı
 
 ୨ৎ ─────── ⋆⋅⚖️⋅⋆ ─────── ୨ৎ
 
 **ABOUT ME**
 
-intro shi
+ꜱ𝛐1 • ın𝗍𝗷 • ꜱ𝛐/ꜱ𝗽153 
+
 
 </div>
 
