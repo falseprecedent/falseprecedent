@@ -48,7 +48,7 @@ boundarieee
 
 ## SOCIALS
 
-[ata](https://hiromo.atabook) ・ [Other](YOUR_LINK)
+[ata](https://hiromi.atabook.org/) ・ [Other](YOUR_LINK)
 
 ୨ৎ ─────────────── ୨ৎ
 
