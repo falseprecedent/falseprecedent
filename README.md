@@ -26,7 +26,8 @@ fandoms and shii
 </td>
 <td align="center" width="50%">
 
-<img src="YOUR_BOUNDARIES_IMAGE" width="100%">
+<img width="510" height="587" alt="IMG_0917" src="https://github.com/user-attachments/assets/088627b0-688d-4979-9cf6-ab37b649d029" />
+
 
 **BOUNDARIES**
 
