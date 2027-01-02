@@ -28,7 +28,11 @@
 
 **INTERESTS**
 
-fandoms and shii
+jujutsu kaisen 
+hoyo  /  gacha 
+sakamoto days
+unstable universe
+mcyts /  other smps
 
 </td>
 <td align="center" width="50%">
@@ -38,7 +42,11 @@ fandoms and shii
 
 **BOUNDARIES**
 
-boundarieee
+use masc terms on me !
+i am a morally grey person
+i am very strict about my ideals
+i will treat you with decency 
+im not that talkative and usually drained
 
 </td>
 </tr>
