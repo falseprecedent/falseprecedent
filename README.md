@@ -23,34 +23,38 @@
 <tr>
 <td align="center" width="50%">
 
-<img width="1200" height="1200" alt="IMG_1179" src="https://github.com/user-attachments/assets/abc00655-5dbb-4f61-b591-896a744b0cc0" />
 
+<table align="center">
+<tr>
+<td align="center" width="50%" valign="top">
 
-**INTERESTS**
+<img width="280" src="https://github.com/user-attachments/assets/abc00655-5dbb-4f61-b591-896a744b0cc0" />
 
-jujutsu kaisen 
-hoyo  /  gacha 
-sakamoto days
-unstable universe
-mcyts /  other smps
+<h3>𝗜𝗡𝗧𝗘𝗥𝗘𝗦𝗧𝗦</h3>
+
+jυjυтѕυ ƙαιѕєη<br>
+нσуσ / gαcнα<br>
+ѕαƙαмσтσ ∂αуѕ<br>
+υηѕтαвℓє υηινєяѕє<br>
+мcутѕ / σтнєя ѕмρѕ
 
 </td>
-<td align="center" width="50%">
+<td align="center" width="50%" valign="top">
 
-<img width="1200" height="1264" alt="IMG_0917" src="https://github.com/user-attachments/assets/088627b0-688d-4979-9cf6-ab37b649d029" />
+<img width="280" src="https://github.com/user-attachments/assets/088627b0-688d-4979-9cf6-ab37b649d029" />
 
+<h3>𝗕𝗢𝗨𝗡𝗗𝗔𝗥𝗜𝗘𝗦</h3>
 
-**BOUNDARIES**
-
-use masc terms on me !
-i am a morally grey person
-i am very strict about my ideals
-i will treat you with decency 
-im not that talkative and usually drained
+ρℓєαѕє υѕє мαѕcυℓιηє ρяσησυηѕ<br><br>
+ι'м ρяєтту ѕтυввσяη αвσυт му ρяιηcιρℓєѕ<br><br>
+ι нσℓ∂ му ι∂єαℓѕ cℓσѕє тσ мє<br><br>
+мυтυαℓ ∂єcєηcу αη∂ яєѕρєcт мαттєя<br><br>
+ι cαη вє qυιєт αη∂ ѕσмєтιмєѕ ѕσcιαℓℓу ∂яαιηє∂
 
 </td>
 </tr>
 </table>
+
 
 <div align="center">
 
