@@ -17,7 +17,8 @@ intro shi
 <tr>
 <td align="center" width="50%">
 
-<img src="YOUR_INTERESTS_IMAGE" width="100%">
+<img width="1200" height="1200" alt="IMG_1179" src="https://github.com/user-attachments/assets/abc00655-5dbb-4f61-b591-896a744b0cc0" />
+
 
 **INTERESTS**
 
@@ -26,7 +27,7 @@ fandoms and shii
 </td>
 <td align="center" width="50%">
 
-<img width="510" height="587" alt="IMG_0917" src="https://github.com/user-attachments/assets/088627b0-688d-4979-9cf6-ab37b649d029" />
+<img width="1200" height="1264" alt="IMG_0917" src="https://github.com/user-attachments/assets/088627b0-688d-4979-9cf6-ab37b649d029" />
 
 
 **BOUNDARIES**
