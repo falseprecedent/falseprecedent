@@ -28,7 +28,7 @@
 <tr>
 <td align="center" width="50%" valign="top">
 
-<img width="280" src="https://github.com/user-attachments/assets/abc00655-5dbb-4f61-b591-896a744b0cc0" />
+<img width="160" src="https://github.com/user-attachments/assets/abc00655-5dbb-4f61-b591-896a744b0cc0" />
 
 <h3>𝗜𝗡𝗧𝗘𝗥𝗘𝗦𝗧𝗦</h3>
 
@@ -50,7 +50,7 @@ jυjυтѕυ ƙαιѕєη<br>
 </td>
 <td align="center" width="50%" valign="top">
 
-<img width="280" src="https://github.com/user-attachments/assets/088627b0-688d-4979-9cf6-ab37b649d029" />
+<img width="160" src="https://github.com/user-attachments/assets/088627b0-688d-4979-9cf6-ab37b649d029" />
 
 <h3>𝗕𝗢𝗨𝗡𝗗𝗔𝗥𝗜𝗘𝗦</h3>
 
