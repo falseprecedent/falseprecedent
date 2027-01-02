@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="YOUR_IMAGE_LINK" width="200">
+<img width="1200" height="1025" alt="IMG_1180" src="https://github.com/user-attachments/assets/0b56d211-9f88-48e0-9625-b95fc1ca6707" />
+
 
 # name name 
 
